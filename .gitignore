@@ -1,0 +1,18 @@
+# 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 注意：outputs/ 里的图会被仓库跟踪，方便直接在 GitHub 上看结果
+
+# IDE
+.idea/
+.vscode/
+
+# 课程讲义（不随仓库分发）
+task-sources/
