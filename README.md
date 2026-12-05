@@ -33,7 +33,7 @@ project2-visualization-student/
 │   ├── learning_states.npz   # 301 组历史 (W, b)，形状 (301,2,3) 与 (301,3)
 │   └── learning_history.csv  # 301 行训练/验证准确率
 ├── outputs/              # 运行后生成的 PNG
-├── task-sources/         # 课程讲义 PDF（Task 1–4）
+├── task-sources/         # 课程讲义 PDF（Task 1–4，未随仓库分发）
 ├── requirements.txt
 └── README.md
 ```
